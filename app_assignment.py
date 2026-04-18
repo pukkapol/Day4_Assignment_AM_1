@@ -39,7 +39,7 @@ if uploaded_file is not None:
     # Make the prediction
     # (1) PLEASE source code HERE !
     # (2) PLEASE source code HERE !
-    preds = loaded_model.predict(x)
+    preds = model.predict(x)
     top_preds = decode_predictions(preds, top=3)[0]
 
 
